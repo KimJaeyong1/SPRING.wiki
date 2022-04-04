@@ -33,3 +33,6 @@
 
 ## maven update
 * Project 폴더 우클릭 - Maven - Update Project 현재 project 체크하고 Ok 클릭
+
+## Tomcat을 사용하여 Project 실행 확인
+* Project 폴더 우클릭 Run As - Run on Server 헬로 월드! 를 확인 (초기 실행시 한글 깨짐)
