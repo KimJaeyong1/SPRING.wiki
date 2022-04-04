@@ -83,6 +83,6 @@
 ## 4. junit 버전 변경
 1. Project 안에 있는 pom.xml 파일 열기
 2. pom.xml 코드 추가<br>
-`<artifactId>junit</artifactId>`
+`<artifactId>junit</artifactId>`<br>
 `<version>4.7</version>`				<< 여기를<br>
 `<version>4.12</version><!-- 내가 변경 -->`		<< 이렇게 수정<br>
